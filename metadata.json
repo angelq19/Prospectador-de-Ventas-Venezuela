@@ -1,0 +1,6 @@
+{
+  "name": "Prospección de Clientes y Ventas Venezuela",
+  "description": "Herramienta avanzada de prospección comercial, auditoría de perfiles en Google Maps e ingeniería de ventas para locales y negocios en Venezuela.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
